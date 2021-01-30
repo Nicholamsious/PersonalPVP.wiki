@@ -25,6 +25,9 @@ _Command labels, aliases and permissions can be modified in commands.yml._
 - */pvpother disable <player>* - Disable PVP for a player.
 <br>Default Permission: `personalpvp.pvpother`
 
+**/pvpresetplayer <player>** - Resets PVP for a specific player. They don't have to be online for this to work.
+<br>Default Permission: `personalpvp.resetplayer`
+
 **/pvplist** - List every player (including offline players) who has PVP toggled from the default setting.
 <br>Default Permission: `personalpvp.listpvp`
 
