@@ -65,3 +65,8 @@ Command Permissions:
 
     personalpvp.listpermissions
 
+Other:
+
+ pvp.cooldown.bypass
+
+
