@@ -2,7 +2,7 @@ Commands:
  /pvp [help | list | lock [...] | other [...] | reset | reload | control [...] | togglebar]
 
 
-Permissions:
+Command Permissions:
 
     personalpvp.player
 
