@@ -4,6 +4,10 @@ Commands:
 
 Command Permissions:
 
+    personalpvp.always.on
+
+    personalpvp.always.off
+
     personalpvp.player
 
     personalpvp.admin
