@@ -2,7 +2,7 @@ Commands:
  /pvp [help | list | lock [...] | other [...] | reset | reload | control [...] | togglebar]
 
 
-Command Permissions:
+Permissions:
 
     personalpvp.always.on (1.5.0-SNAPSHOT)
 
@@ -69,8 +69,6 @@ Command Permissions:
 
     personalpvp.listpermissions
 
-Other:
-
- pvp.cooldown.bypass
+    pvp.cooldown.bypass
 
 
