@@ -4,9 +4,9 @@ Commands:
 
 Command Permissions:
 
-    personalpvp.always.on
+    personalpvp.always.on (1.5.0-SNAPSHOT)
 
-    personalpvp.always.off
+    personalpvp.always.off (1.5.0-SNAPSHOT)
 
     personalpvp.player
 
